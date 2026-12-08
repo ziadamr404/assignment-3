@@ -48,7 +48,11 @@ bool MemoryTicTacToe::is_draw(const bgf::Player<char>& player) const {
 }
 
 std::vector<std::vector<char>> MemoryTicTacToe::get_display_matrix() const {
-    return std::vector<std::vector<char>>(3, std::vector<char>(3, ' '));
+    auto display = board;
+    for (auto& row : display)
+        for (auto& cell : row)
+            if (cell != ' ') cell = '#';
+    return display;
 }
 
 std::vector<bgf::Move<char>> MemoryTicTacToe::get_valid_moves(char symbol) const {
@@ -97,3 +101,4 @@ std::optional<bgf::Move<char>> MemoryConsoleUI::get_human_move(const bgf::Player
     }
     return bgf::Move<char>(x, y, player.get_symbol());
 }
+
