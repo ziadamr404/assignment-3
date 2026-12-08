@@ -42,7 +42,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
@@ -141,11 +141,13 @@
   <ItemGroup>
     <ClInclude Include="..\BoardGame_Framework.h" />
     <ClInclude Include="..\MemoryTicTacToe.h" />
+    <ClInclude Include="..\NumericalTicTacToe.h" />
     <ClInclude Include="..\XO_Game.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\main.cpp" />
     <ClCompile Include="..\MemoryTicTacToe.cpp" />
+    <ClCompile Include="..\NumericalTicTacToe.cpp" />
     <ClCompile Include="..\XO_Game.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
