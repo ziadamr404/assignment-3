@@ -1,24 +1,27 @@
 // File with team details and who did which part of the code
-SECTION:       S05
+SECTION:       S13,25
 
-ZIP_FILE:      CS213_A2_Part2_S05_ID1_ID2_ID3_ID4.zip
+ZIP_FILE:      A3_S25,13_Part1_Maya_20250076,20250660,20251471,20260949.zip
 
-ID1:           20250001
-NAME1:         Full Name
-FILES1:        Memory.h, Memory.cpp
+ID1:           20250076
+NAME1:         Adam Mohamed Ibrahem
+FILES1:        NumericalTicTacToe.h, NumericalTicTacToe.cpp,MemoryTicTacToe.cpp,MemoryTicTacToe.h
 
-ID2:           20250002
-NAME2:         Full Name
-FILES2:        CPU.h, CPU.cpp
 
-ID3:           20250003
-NAME3:         Full Name
-FILES3:        Machine.h, Machine.cpp
+ID2:           20250660
+NAME2:         Malk Ayman Abdrab El Naby
+FILES2:        NumericalTicTacToe.h, NumericalTicTacToe.cpp,MemoryTicTacToe.cpp,MemoryTicTacToe.h
 
-ID4:           20250004
-NAME4:         Full Name
-FILES4:        A2-S05-IDs.cpp
 
-GITHUB:        https://github.com/...
-VIDEO_DESIGN:  https://youtube.com/...
-VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
+ID3:           20251471
+NAME3:         Hadeer Abdelhady Ramadan           
+FILES3:        NumericalTicTacToe.h, NumericalTicTacToe.cpp,MemoryTicTacToe.cpp,MemoryTicTacToe.h
+
+
+ID4:           20260949
+NAME4:         Ziad Amr  elbihiry 
+FILES4:        NumericalTicTacToe.h,NumericalTicTacToe.cpp,MemoryTicTacToe.cpp,MemoryTicTacToe.h
+
+GITHUB:        https://github.com/ziadamr404/assignment-3.git
+VIDEO_DESIGN:  
+VIDEO_GUI:    

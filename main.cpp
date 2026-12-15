@@ -22,6 +22,7 @@ void play_numerical() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
 void play_MisereTicTacToe() {
     auto ui = std::make_shared<MisereConsoleUI>();
     auto board = std::make_shared<MisereBoard>();
