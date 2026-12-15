@@ -6,6 +6,8 @@
 #include <optional>
 #include <string>
 #include <vector>
+#include <random>
+#include <utility>
 
 class DiamondBoard : public bgf::Board<char> {
 private:
@@ -25,7 +27,34 @@ public:
     std::vector<bgf::Move<char>> get_valid_moves(char symbol) const override;
     std::vector<std::vector<char>> get_display_matrix() const override;
 };
+class DiamondSmartPlayer : public bgf::Player<char> {
+private:
 
+    struct Line {
+        std::vector<std::pair<int, int>> cells;
+        int len;
+    };
+
+    static constexpr int TOTAL_CELLS = 25;
+    static constexpr int MIN_MOVES_TO_WIN = 11;
+    static constexpr int WIN_SCORE = 100000;
+    static constexpr int INF = 1000000;
+
+    std::vector<Line> lines;
+    bgf::Player<char> self_probe;
+    bgf::Player<char> opp_probe;
+    std::mt19937 rng{ std::random_device{}() };
+
+    char opponent_symbol() const;
+    void build_lines();
+    int evaluate(const bgf::Board<char>& b) const;
+    int pick_depth(int empty_cells) const;
+    int alphabeta(bgf::Board<char>& b, int depth, int alpha, int beta, bool maximizing) const;
+
+public:
+    DiamondSmartPlayer(std::string name, char symbol);
+    std::optional<bgf::Move<char>> choose_move() override;
+};
 
 
 class DiamondConsoleUI : public bgf::ConsoleUI<char> {
