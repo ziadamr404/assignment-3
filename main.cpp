@@ -6,6 +6,9 @@
 #include "DiamondTicTacToe.h"
 #include "FourInARow_Game.h"
 #include "SUS_Game.h"
+#include "FourByFour_Game.h"
+#include "Pyramid_Game.h"
+#include "Obstacles_Game.h"
 #include <iostream>
 #include <limits>
 
@@ -58,6 +61,28 @@ void play_DiamondTicTacToe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_four_by_four() {
+    auto ui = std::make_shared<FourByFourConsoleUI>();
+    auto board = std::make_shared<FourByFourBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_pyramid() {
+    auto ui = std::make_shared<PyramidConsoleUI>();
+    auto board = std::make_shared<PyramidBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+void play_obstacles() {
+    auto ui = std::make_shared<ObstaclesConsoleUI>();
+    auto board = std::make_shared<ObstaclesBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -66,15 +91,15 @@ int main() {
             << "==============================\n"
             << "1.Memory Tic-Tac-Toe (3x3) \n"
             << "2.Numerical Tic-Tac-Toe (3x3)\n"
-            << "3. \n"
+            << "3.Obstacles Tic-Tac-Toe (6x6)\n"
             << "4.SUS Game\n"
             << "5.Four-in-a-row\n"
             << "6.\n"
             << "7.\n"
             << "8.MisereTicTacToe (3x3)\n"
             << "9.DiamondTicTacToe(5x5)\n"
-            << "10\n"
-            << "11.\n"
+            << "10.4x4 Tic-Tac-Toe\n"
+            << "11.Pyramid Tic-Tac-Toe\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -95,7 +120,7 @@ int main() {
             play_numerical();
             break;
         case 3:
-
+            play_obstacles();
             break;
         case 4:
             play_sus();
@@ -114,8 +139,10 @@ int main() {
             play_DiamondTicTacToe();
             break;
         case 10:
+            play_four_by_four();
             break;
         case 11:
+            play_pyramid();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";

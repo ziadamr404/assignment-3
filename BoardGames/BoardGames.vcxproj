@@ -140,14 +140,28 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="..\BoardGame_Framework.h" />
+    <ClInclude Include="..\DiamondTicTacToe.h" />
+    <ClInclude Include="..\FourByFour_Game.h" />
+    <ClInclude Include="..\FourInARow_Game.h" />
     <ClInclude Include="..\MemoryTicTacToe.h" />
+    <ClInclude Include="..\MisereTicTacToe.h" />
     <ClInclude Include="..\NumericalTicTacToe.h" />
+    <ClInclude Include="..\Obstacles_Game.h" />
+    <ClInclude Include="..\Pyramid_Game.h" />
+    <ClInclude Include="..\SUS_Game.h" />
     <ClInclude Include="..\XO_Game.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\DiamondTicTacToe.cpp" />
+    <ClCompile Include="..\FourByFour_Game.cpp" />
+    <ClCompile Include="..\FourInARow_Game.cpp" />
     <ClCompile Include="..\main.cpp" />
     <ClCompile Include="..\MemoryTicTacToe.cpp" />
+    <ClCompile Include="..\MisereTicTacToe.cpp" />
     <ClCompile Include="..\NumericalTicTacToe.cpp" />
+    <ClCompile Include="..\Obstacles_Game.cpp" />
+    <ClCompile Include="..\Pyramid_Game.cpp" />
+    <ClCompile Include="..\SUS_Game.cpp" />
     <ClCompile Include="..\XO_Game.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
