@@ -48,6 +48,12 @@
     <ClInclude Include="..\Obstacles_Game.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="..\WordBoard.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\FiveByFiveTicTacToe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\main.cpp">
@@ -81,6 +87,12 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="..\Pyramid_Game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\FiveByFiveTicTacToe.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WordBoard.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

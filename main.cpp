@@ -9,6 +9,8 @@
 #include "FourByFour_Game.h"
 #include "Pyramid_Game.h"
 #include "Obstacles_Game.h"
+#include "FiveByFiveTicTacToe.h"
+#include "WordBoard.h"
 #include <iostream>
 #include <limits>
 
@@ -83,6 +85,21 @@ void play_obstacles() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_five_by_five() {
+    auto ui = std::make_shared<FiveByFiveConsoleUI>();
+    auto board = std::make_shared<FiveByFiveTicTacToe>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_word() {
+    auto ui = std::make_shared<WordConsoleUI>();
+    auto board = std::make_shared<WordBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -94,8 +111,8 @@ int main() {
             << "3.Obstacles Tic-Tac-Toe (6x6)\n"
             << "4.SUS Game\n"
             << "5.Four-in-a-row\n"
-            << "6.\n"
-            << "7.\n"
+            << "6.5x5 Tic-Tac-Toe\n"
+            << "7.Word Tic-Tac-Toe\n"
             << "8.MisereTicTacToe (3x3)\n"
             << "9.DiamondTicTacToe(5x5)\n"
             << "10.4x4 Tic-Tac-Toe\n"
@@ -129,8 +146,10 @@ int main() {
             play_four_in_a_row();
             break;
         case 6:
+            play_five_by_five();
             break;
         case 7:
+            play_word();
             break;
         case 8:
             play_MisereTicTacToe();
